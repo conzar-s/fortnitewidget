@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; font-src 'self'; style-src 'self'; script-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fortnite Countdown</title>
+  <link rel="stylesheet" href="widget.css">
+  <script src="widget.js" defer></script>
+</head>
+<body>
+  <main class="widget">
+    <p class="tagline">The End has never sounded this good.</p>
+    <div class="artwork">
+      <img id="event-image" alt="Current Fortnite event artwork" draggable="false" hidden>
+    </div>
+    <div class="clock">
+      <time id="countdown" role="timer">--:--:--</time>
+      <span id="glitch" aria-hidden="true"></span>
+    </div>
+  </main>
+</body>
+</html>

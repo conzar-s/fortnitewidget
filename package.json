@@ -18,6 +18,39 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "electron .",
+    "dist:win": "electron-builder --win nsis --x64 --publish never"
+  },
+  "build": {
+    "appId": "io.github.conzar-s.fortnitewidget",
+    "productName": "Fortnite Widget",
+    "artifactName": "FortniteWidget-Setup-${version}.${ext}",
+    "directories": {
+      "output": "installer-output"
+    },
+    "files": [
+      "index.js",
+      "event-cache.js",
+      "preload.js",
+      "widget.*",
+      "assets/**"
+    ],
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": false,
+      "allowToChangeInstallationDirectory": true,
+      "include": "build/installer.nsh",
+      "installerIcon": "assets/icon.ico",
+      "uninstallerIcon": "assets/icon.ico"
+    }
+  },
+  "devDependencies": {
+    "electron": "45.0.0",
+    "electron-builder": "^26.18.0"
   }
 }
