@@ -1,0 +1,23 @@
+{
+  "name": "fortnitewidget",
+  "version": "1.0.0",
+  "description": "The End has never sounded this good.",
+  "keywords": [
+    "widget"
+  ],
+  "homepage": "https://github.com/conzar-s/fortnitewidget#readme",
+  "bugs": {
+    "url": "https://github.com/conzar-s/fortnitewidget/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/conzar-s/fortnitewidget.git"
+  },
+  "license": "BSD-2-Clause",
+  "author": "conzer",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
